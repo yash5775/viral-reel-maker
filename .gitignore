@@ -1,0 +1,11 @@
+.DS_Store
+.venv/
+__pycache__/
+# built by setup.sh
+tools/transcribe
+# rejected voice takes
+haldi/audio/version1_raw.mp3
+haldi/audio/voiceover_version1_21s.mp3
+# never commit logins or keys
+.env*
+.claude/settings.local.json

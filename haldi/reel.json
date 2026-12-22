@@ -1,0 +1,101 @@
+{
+ "name": "haldi_outfits_reel",
+ "duration": 21.5,
+ "voiceover": "audio/voiceover_version2_21s.mp3",
+ "shots": [
+  [
+   "06_bandi",
+   0.0,
+   "slide",
+   "Haldi Ke Liye",
+   0.5
+  ],
+  [
+   "01_yellow_kurta",
+   2.55,
+   "slide",
+   "Yellow Kurta",
+   2.95
+  ],
+  [
+   "02_chikankari",
+   4.63,
+   "slide",
+   "Chikankari Kurta",
+   4.8
+  ],
+  [
+   "03_floral",
+   6.75,
+   "slide",
+   "Floral Kurta",
+   6.95
+  ],
+  [
+   "04_dhoti",
+   8.82,
+   "slide",
+   "Dhoti Kurta",
+   9.0
+  ],
+  [
+   "05_linen_coord",
+   11.04,
+   "slide",
+   "Linen Co-ord",
+   11.25
+  ],
+  [
+   "06_bandi",
+   12.96,
+   "slide",
+   "Bandi Jacket",
+   13.4
+  ],
+  [
+   "07_twist_haldi",
+   15.25,
+   "rise",
+   null,
+   null
+  ],
+  [
+   "07b_carefree",
+   16.76,
+   "slide",
+   null,
+   null
+  ],
+  [
+   "08_mirror_a",
+   18.1,
+   "zoomblur",
+   null,
+   null
+  ],
+  [
+   "09_mirror_b",
+   19.73,
+   "cut",
+   null,
+   null
+  ]
+ ],
+ "full_frame": [
+  "08_mirror_a",
+  "09_mirror_b"
+ ],
+ "cta": {
+  "at": 18.7,
+  "word": "\"Haldi\""
+ },
+ "cover": {
+  "tab": "HALDI KE LIYE",
+  "title": "6 OUTFITS",
+  "line": "sab budget mein",
+  "hero": "06_bandi"
+ },
+ "zoom": {
+  "04_dhoti": 0.86
+ }
+}
